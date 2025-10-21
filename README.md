@@ -11,7 +11,7 @@
 - 📊 I work with **Power BI, Power Query, Excel, SQL, and DAX** to explore, clean, and visualize data.  
 - 🧩 Skilled in **data modeling**, **KPI tracking**, and building **interactive dashboards**.  
 - 🌱 Currently enhancing my skills in **advanced DAX and business data storytelling**.  
-- 👨‍💻 Check out my portfolio: [Yasser’s Portfolio](https://yasser-portfolio-kappa.vercel.app/)  
+- 👨‍💻 Check out my portfolio: [Yasser’s Portfolio](https://yasser-allam.netlify.app)  
 - 📫 Reach me at: **yassseer225@gmail.com**  
 - 💬 I love talking about **data visualization, insights, and dashboard design**.  
 
